@@ -1,51 +1,51 @@
 Thunderball Automated Update
 
-Latest draw: #4019
-Draw date: 2026-12-02
-Draw result: 10-15-18-26-29 | TB 06
+Latest draw: #4020
+Draw date: 2026-12-04
+Draw result: 01-03-19-34-39 | TB 08
 Machine: Excalibur4
 Ball set: T8
 
 Evaluation against previous prediction
 --------------------------------------
-Prediction generated at: 2026-12-02T16:39:14+00:00
+Prediction generated at: 2026-12-03T20:56:19+00:00
 Winning tickets: 0 of 9
-Best main match count: 2
+Best main match count: 1
 Thunderball hits: 0
 Total payout: GBP0
 Total cost: GBP9
 Net result: GBP-9
 
 Per-ticket results:
-01. 07-10-11-15-38 | TB 03 | main matches 2 | thunderball N | payout GBP0
+01. 07-10-11-15-38 | TB 03 | main matches 0 | thunderball N | payout GBP0
 02. 11-23-25-32-33 | TB 12 | main matches 0 | thunderball N | payout GBP0
-03. 02-03-17-24-26 | TB 07 | main matches 1 | thunderball N | payout GBP0
-04. 06-16-19-30-32 | TB 13 | main matches 0 | thunderball N | payout GBP0
+03. 01-11-27-37-38 | TB 07 | main matches 1 | thunderball N | payout GBP0
+04. 01-16-24-26-38 | TB 06 | main matches 1 | thunderball N | payout GBP0
 05. 14-15-31-35-39 | TB 03 | main matches 1 | thunderball N | payout GBP0
-06. 01-10-16-23-35 | TB 12 | main matches 1 | thunderball N | payout GBP0
-07. 05-15-21-36-38 | TB 07 | main matches 1 | thunderball N | payout GBP0
-08. 06-11-16-29-37 | TB 03 | main matches 1 | thunderball N | payout GBP0
-09. 03-11-14-26-33 | TB 11 | main matches 1 | thunderball N | payout GBP0
+06. 05-15-21-36-38 | TB 07 | main matches 0 | thunderball N | payout GBP0
+07. 16-18-21-25-27 | TB 12 | main matches 0 | thunderball N | payout GBP0
+08. 03-11-14-26-33 | TB 11 | main matches 1 | thunderball N | payout GBP0
+09. 01-04-06-10-28 | TB 07 | main matches 1 | thunderball N | payout GBP0
 
-Next prediction for draw #4020
+Next prediction for draw #4021
 --------------------------------
-Generated at: 2026-12-03T20:56:19+00:00
+Generated at: 2026-12-05T02:49:44+00:00
 Prediction method: Current Optimizer
 Objective mode: downside_aware
-Estimated expected payout: GBP6.38
-Estimated probability of payout >= GBP10: 28.56%
-Estimated probability of break-even: 29.12%
+Estimated expected payout: GBP6.47
+Estimated probability of payout >= GBP10: 29.68%
+Estimated probability of break-even: 30.08%
 Coverage score: 0.6513
 
 Predicted tickets:
-01. 07-10-11-15-38 | TB 03
+01. 14-15-31-35-39 | TB 03
 02. 11-23-25-32-33 | TB 12
-03. 01-11-27-37-38 | TB 07
-04. 01-16-24-26-38 | TB 06
-05. 14-15-31-35-39 | TB 03
-06. 05-15-21-36-38 | TB 07
-07. 16-18-21-25-27 | TB 12
-08. 03-11-14-26-33 | TB 11
-09. 01-04-06-10-28 | TB 07
+03. 01-15-24-26-38 | TB 07
+04. 01-05-07-23-25 | TB 11
+05. 06-12-16-29-37 | TB 03
+06. 03-11-14-26-33 | TB 11
+07. 07-10-11-15-38 | TB 12
+08. 03-21-25-37-39 | TB 06
+09. 08-23-28-30-31 | TB 11
 
 Model note: Optimized with downside-aware scoring to reduce complete-loss scenarios while keeping target-payout coverage under a history-weighted simulation model. Main balls with no historical co-occurrence were excluded (0 excluded).

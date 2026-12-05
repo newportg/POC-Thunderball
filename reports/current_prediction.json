@@ -9,26 +9,26 @@
     "ticket_count": 9
   },
   "coverage_score": 0.6513,
-  "estimated_expected_payout": 6.38,
-  "estimated_probability_break_even": 0.2912,
-  "estimated_probability_target": 0.2856,
-  "generated_at": "2026-12-03T20:56:19+00:00",
+  "estimated_expected_payout": 6.47,
+  "estimated_probability_break_even": 0.3008,
+  "estimated_probability_target": 0.2968,
+  "generated_at": "2026-12-05T02:49:44+00:00",
   "note": "Optimized with downside-aware scoring to reduce complete-loss scenarios while keeping target-payout coverage under a history-weighted simulation model. Main balls with no historical co-occurrence were excluded (0 excluded).",
   "objective_mode": "downside_aware",
   "prediction_method": "current_optimizer",
   "prediction_method_label": "Current Optimizer",
-  "source_latest_draw_number": 4019,
-  "target_draw_number": 4020,
+  "source_latest_draw_number": 4020,
+  "target_draw_number": 4021,
   "target_payout": 10,
   "ticket_count": 9,
   "tickets": [
     {
       "main_numbers": [
-        7,
-        10,
-        11,
+        14,
         15,
-        38
+        31,
+        35,
+        39
       ],
       "thunderball": 3
     },
@@ -45,9 +45,9 @@
     {
       "main_numbers": [
         1,
-        11,
-        27,
-        37,
+        15,
+        24,
+        26,
         38
       ],
       "thunderball": 7
@@ -55,42 +55,22 @@
     {
       "main_numbers": [
         1,
-        16,
-        24,
-        26,
-        38
+        5,
+        7,
+        23,
+        25
       ],
-      "thunderball": 6
+      "thunderball": 11
     },
     {
       "main_numbers": [
-        14,
-        15,
-        31,
-        35,
-        39
+        6,
+        12,
+        16,
+        29,
+        37
       ],
       "thunderball": 3
-    },
-    {
-      "main_numbers": [
-        5,
-        15,
-        21,
-        36,
-        38
-      ],
-      "thunderball": 7
-    },
-    {
-      "main_numbers": [
-        16,
-        18,
-        21,
-        25,
-        27
-      ],
-      "thunderball": 12
     },
     {
       "main_numbers": [
@@ -104,13 +84,33 @@
     },
     {
       "main_numbers": [
-        1,
-        4,
-        6,
+        7,
         10,
-        28
+        11,
+        15,
+        38
       ],
-      "thunderball": 7
+      "thunderball": 12
+    },
+    {
+      "main_numbers": [
+        3,
+        21,
+        25,
+        37,
+        39
+      ],
+      "thunderball": 6
+    },
+    {
+      "main_numbers": [
+        8,
+        23,
+        28,
+        30,
+        31
+      ],
+      "thunderball": 11
     }
   ]
 }
