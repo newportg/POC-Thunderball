@@ -8,17 +8,17 @@
     "sum_sigma_multiplier": 1.5,
     "ticket_count": 9
   },
-  "coverage_score": 0.6641,
-  "estimated_expected_payout": 6.98,
-  "estimated_probability_break_even": 0.2636,
-  "estimated_probability_target": 0.2636,
-  "generated_at": "2026-12-23T01:10:07+00:00",
+  "coverage_score": 0.6667,
+  "estimated_expected_payout": 8.35,
+  "estimated_probability_break_even": 0.3008,
+  "estimated_probability_target": 0.294,
+  "generated_at": "2026-12-24T01:15:31+00:00",
   "note": "Optimized with downside-aware scoring to reduce complete-loss scenarios while keeping target-payout coverage under a history-weighted simulation model. Main balls with no historical co-occurrence were excluded (0 excluded).",
   "objective_mode": "downside_aware",
   "prediction_method": "current_optimizer",
   "prediction_method_label": "Current Optimizer",
-  "source_latest_draw_number": 4030,
-  "target_draw_number": 4031,
+  "source_latest_draw_number": 4031,
+  "target_draw_number": 4032,
   "target_payout": 10,
   "ticket_count": 9,
   "tickets": [
@@ -44,16 +44,6 @@
     },
     {
       "main_numbers": [
-        1,
-        11,
-        27,
-        37,
-        38
-      ],
-      "thunderball": 7
-    },
-    {
-      "main_numbers": [
         2,
         6,
         7,
@@ -61,16 +51,6 @@
         24
       ],
       "thunderball": 13
-    },
-    {
-      "main_numbers": [
-        15,
-        16,
-        19,
-        23,
-        39
-      ],
-      "thunderball": 10
     },
     {
       "main_numbers": [
@@ -84,10 +64,30 @@
     },
     {
       "main_numbers": [
+        1,
+        15,
+        24,
+        26,
+        38
+      ],
+      "thunderball": 6
+    },
+    {
+      "main_numbers": [
+        7,
+        8,
+        23,
+        30,
+        38
+      ],
+      "thunderball": 12
+    },
+    {
+      "main_numbers": [
         6,
-        11,
+        14,
         16,
-        29,
+        30,
         37
       ],
       "thunderball": 3
@@ -104,13 +104,13 @@
     },
     {
       "main_numbers": [
-        1,
-        10,
-        16,
+        11,
         23,
-        35
+        25,
+        31,
+        33
       ],
-      "thunderball": 11
+      "thunderball": 12
     }
   ]
 }
