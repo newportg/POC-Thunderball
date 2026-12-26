@@ -8,17 +8,17 @@
     "sum_sigma_multiplier": 1.5,
     "ticket_count": 9
   },
-  "coverage_score": 0.6667,
-  "estimated_expected_payout": 8.35,
-  "estimated_probability_break_even": 0.3008,
-  "estimated_probability_target": 0.294,
-  "generated_at": "2026-12-24T01:15:31+00:00",
+  "coverage_score": 0.6846,
+  "estimated_expected_payout": 8.15,
+  "estimated_probability_break_even": 0.3028,
+  "estimated_probability_target": 0.2956,
+  "generated_at": "2026-12-26T01:00:03+00:00",
   "note": "Optimized with downside-aware scoring to reduce complete-loss scenarios while keeping target-payout coverage under a history-weighted simulation model. Main balls with no historical co-occurrence were excluded (0 excluded).",
   "objective_mode": "downside_aware",
   "prediction_method": "current_optimizer",
   "prediction_method_label": "Current Optimizer",
-  "source_latest_draw_number": 4031,
-  "target_draw_number": 4032,
+  "source_latest_draw_number": 4032,
+  "target_draw_number": 4033,
   "target_payout": 10,
   "ticket_count": 9,
   "tickets": [
@@ -31,16 +31,6 @@
         37
       ],
       "thunderball": 12
-    },
-    {
-      "main_numbers": [
-        14,
-        15,
-        31,
-        35,
-        39
-      ],
-      "thunderball": 3
     },
     {
       "main_numbers": [
@@ -64,6 +54,16 @@
     },
     {
       "main_numbers": [
+        7,
+        8,
+        23,
+        30,
+        38
+      ],
+      "thunderball": 3
+    },
+    {
+      "main_numbers": [
         1,
         15,
         24,
@@ -74,20 +74,20 @@
     },
     {
       "main_numbers": [
-        7,
-        8,
-        23,
-        30,
-        38
+        15,
+        18,
+        21,
+        25,
+        27
       ],
       "thunderball": 12
     },
     {
       "main_numbers": [
         6,
-        14,
+        11,
         16,
-        30,
+        29,
         37
       ],
       "thunderball": 3
